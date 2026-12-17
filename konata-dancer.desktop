@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Konata Desktop Dancer
+Comment=Konata dançando na sua tela
+Exec=konata-dancer
+Icon=konata-dancer
+Terminal=false
+Categories=Utility;Amusement;
